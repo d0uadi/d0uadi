@@ -7,10 +7,10 @@
 ### Main Skills
 
 
+### Main Skills
+
 <p>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,anaconda,r,sklearn,tensorflow,pytorch,postgres,git,linux,docker" />
+  <a href="https://skill-icons-v2.vercel.app">
+    <img src="https://skill-icons-v2.vercel.app/api/icons?i=python,anaconda,r,sklearn,tensorflow,pytorch,numpy,pandas,postgres,git,linux,docker" />
   </a>
-  <img src="https://cdn.simpleicons.org/numpy/013243" height="48" alt="NumPy" />
-  <img src="https://cdn.simpleicons.org/pandas/150458" height="48" alt="Pandas" />
 </p>
